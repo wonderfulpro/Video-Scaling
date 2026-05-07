@@ -1,0 +1,54 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {sim_tb_simulate.do}
+# vsim -voptargs=""+acc"" -L xil_defaultlib -L xpm -L axis_infrastructure_v1_1_0 -L axis_protocol_checker_v1_2_1 -L axi4stream_vip_v1_1_1 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -lib xil_defaultlib xil_defaultlib.sim_tb xil_defaultlib.glbl 
+# Start time: 16:13:01 on Jul 16,2024
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10017) vopt and vlog detected inconsistent ordering of options -L xil_defaultlib and -L axi4stream_vip_v1_1_1 for design-unit 'design_2_axi4stream_vip_0_0'. vopt will ignore the ordering that was given to vlog.
+# ** Warning: (vopt-10017) vopt and vlog detected inconsistent ordering of options -L xil_defaultlib and -L axi4stream_vip_v1_1_1 for design-unit 'axi4stream_vip_v1_1_1_top'. vopt will ignore the ordering that was given to vlog.
+# ** Warning: ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v(37): (vopt-2685) [TFMPC] - Too few port connections for 'axi_stream_0'.  Expected 14, found 10.
+# ** Warning: ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v(37): (vopt-2718) [TFMPC] - Missing connection for port 'm00_axis_tvalid'.
+# ** Warning: ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v(37): (vopt-2718) [TFMPC] - Missing connection for port 'm00_axis_tlast'.
+# ** Warning: ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v(37): (vopt-2718) [TFMPC] - Missing connection for port 'm00_axis_tstrb'.
+# ** Warning: ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v(37): (vopt-2718) [TFMPC] - Missing connection for port 'm00_axis_tdata'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=7.
+# Loading work.sim_tb(fast)
+# Loading work.design_2_wrapper(fast)
+# Loading work.design_2(fast)
+# Loading sv_std.std
+# Loading work.design_2_axi4stream_vip_0_0(fast)
+# Loading axi4stream_vip_v1_1_1.axi4stream_vip_v1_1_1_top(fast)
+# Loading xilinx_vip.xil_common_vip_pkg(fast)
+# Loading xilinx_vip.axi4stream_vip_pkg(fast)
+# Loading xilinx_vip.axi4stream_vip_if_sv_unit(fast)
+# Loading xilinx_vip.axi4stream_vip_if(fast)
+# Loading xilinx_vip.axi4stream_vip_if(fast__2)
+# Loading xilinx_vip.axi4stream_vip_axi4streampc(fast__1)
+# Loading work.design_2_axi_stream_0_0(fast)
+# Loading work.axi_stream_v1_0(fast)
+# Loading work.axi_stream_v1_0_M00_AXIS(fast)
+# Loading work.axi_stream_v1_0_S00_AXIS(fast)
+# Loading work.glbl(fast)
+# 1
+# 1
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Xilinx AXI4STREAM VIP Found at Path: sim_tb.design_2_wrapper_u0.design_2_i.axi4stream_vip_0.inst
+add wave -position insertpoint sim:/sim_tb/design_2_wrapper_u0/design_2_i/axi4stream_vip_0/*
+add wave -position insertpoint sim:/sim_tb/design_2_wrapper_u0/design_2_i/axi_stream_0/*
+run 1ms
+
+# End time: 16:29:29 on Jul 16,2024, Elapsed time: 0:16:28
+# Errors: 0, Warnings: 7

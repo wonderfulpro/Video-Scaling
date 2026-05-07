@@ -1,0 +1,410 @@
+
+*** Running vivado
+    with args -log design_1_axi_lite_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_lite_0_0.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source design_1_axi_lite_0_0.tcl -notrace
+Command: synth_design -top design_1_axi_lite_0_0 -part xcku060-ffva1156-2-i -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcku060'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcku060'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 26548 
+WARNING: [Synth 8-2507] parameter declaration becomes local in axi_lite_v1_0_M00_AXI with formal parameter declaration list [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:120]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 414.402 ; gain = 54.086
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_axi_lite_0_0' [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ip/design_1_axi_lite_0_0/synth/design_1_axi_lite_0_0.v:57]
+INFO: [Synth 8-638] synthesizing module 'axi_lite_v1_0' [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v:4]
+	Parameter C_M00_AXI_START_DATA_VALUE bound to: -1442840576 - type: integer 
+	Parameter C_M00_AXI_TARGET_SLAVE_BASE_ADDR bound to: 1073741824 - type: integer 
+	Parameter C_M00_AXI_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M00_AXI_TRANSACTIONS_NUM bound to: 4 - type: integer 
+	Parameter C_S01_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S01_AXI_ADDR_WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'axi_lite_v1_0_M00_AXI' [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:4]
+	Parameter C_M_START_DATA_VALUE bound to: -1442840576 - type: integer 
+	Parameter C_M_TARGET_SLAVE_BASE_ADDR bound to: 1073741824 - type: integer 
+	Parameter C_M_AXI_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_TRANSACTIONS_NUM bound to: 4 - type: integer 
+	Parameter TRANS_NUM_BITS bound to: 2 - type: integer 
+	Parameter IDLE bound to: 2'b00 
+	Parameter INIT_WRITE bound to: 2'b01 
+	Parameter INIT_READ bound to: 2'b10 
+	Parameter INIT_COMPARE bound to: 2'b11 
+INFO: [Synth 8-226] default block is never used [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:524]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_v1_0_M00_AXI' (1#1) [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:4]
+INFO: [Synth 8-638] synthesizing module 'axi_lite_v1_0_S01_AXI' [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v:4]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter ADDR_LSB bound to: 2 - type: integer 
+	Parameter OPT_MEM_ADDR_BITS bound to: 1 - type: integer 
+INFO: [Synth 8-226] default block is never used [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v:231]
+INFO: [Synth 8-226] default block is never used [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v:372]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_v1_0_S01_AXI' (2#1) [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v:4]
+INFO: [Synth 8-256] done synthesizing module 'axi_lite_v1_0' (3#1) [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v:4]
+INFO: [Synth 8-256] done synthesizing module 'design_1_axi_lite_0_0' (4#1) [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ip/design_1_axi_lite_0_0/synth/design_1_axi_lite_0_0.v:57]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_AWPROT[2]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_AWPROT[1]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_AWPROT[0]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_ARPROT[2]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_ARPROT[1]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_S01_AXI has unconnected port S_AXI_ARPROT[0]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_M00_AXI has unconnected port M_AXI_BRESP[0]
+WARNING: [Synth 8-3331] design axi_lite_v1_0_M00_AXI has unconnected port M_AXI_RRESP[0]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 446.656 ; gain = 86.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 446.656 ; gain = 86.340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcku060-ffva1156-2-i
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 446.656 ; gain = 86.340
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xcku060-ffva1156-2-i
+WARNING: [Synth 8-6014] Unused sequential element axi_awaddr_reg was removed.  [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:183]
+WARNING: [Synth 8-6014] Unused sequential element axi_araddr_reg was removed.  [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:195]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 446.656 ; gain = 86.340
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 7     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 25    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   4 Input     32 Bit        Muxes := 5     
+	   6 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 12    
+	   4 Input      1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module axi_lite_v1_0_M00_AXI 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 19    
++---Muxes : 
+	   6 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 7     
+	   4 Input      1 Bit        Muxes := 6     
+Module axi_lite_v1_0_S01_AXI 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 5     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 4     
+	   4 Input     32 Bit        Muxes := 5     
+	   2 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 2760 (col length:120)
+BRAMs: 2160 (col length: RAMB18 120 RAMB36 60)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6014] Unused sequential element inst/axi_lite_v1_0_M00_AXI_inst/axi_awaddr_reg was removed.  [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:183]
+WARNING: [Synth 8-6014] Unused sequential element inst/axi_lite_v1_0_M00_AXI_inst/axi_araddr_reg was removed.  [c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v:195]
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_awprot[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_awprot[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_awprot[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_wstrb[3] driven by constant 1
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_wstrb[2] driven by constant 1
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_wstrb[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_wstrb[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_arprot[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_arprot[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_axi_lite_0_0 has port m00_axi_arprot[0] driven by constant 1
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port m00_axi_bresp[0]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port m00_axi_rresp[0]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_awprot[2]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_awprot[1]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_awprot[0]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_arprot[2]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_arprot[1]
+WARNING: [Synth 8-3331] design design_1_axi_lite_0_0 has unconnected port s01_axi_arprot[0]
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[3]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[4]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[4]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[5]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[5]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[6]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[6]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[7]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[7]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[8]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[8]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[9]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[9]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[10]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[10]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[11]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[11]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[12]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[12]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[13]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[13]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[14]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[14]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[15]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[15]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[16]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[16]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[17]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[17]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[18]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[18]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[19]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[19]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[20]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[20]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[21]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[21]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[22]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[22]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[23]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[23]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[24]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[24]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[26]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[25]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[27]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[26]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[28]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[27]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[29]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[28]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[29]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[30] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[31] )
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_S01_AXI_inst/axi_rresp_reg[0]' (FDRE) to 'inst/axi_lite_v1_0_S01_AXI_inst/axi_rresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/axi_lite_v1_0_S01_AXI_inst/axi_rresp_reg[1] )
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_S01_AXI_inst/axi_bresp_reg[0]' (FDRE) to 'inst/axi_lite_v1_0_S01_AXI_inst/axi_bresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/axi_lite_v1_0_S01_AXI_inst/axi_bresp_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_15/\inst/axi_lite_v1_0_M00_AXI_inst/axi_araddr_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_15/\inst/axi_lite_v1_0_M00_AXI_inst/axi_araddr_reg[1] )
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[3]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[4]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[5]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[6]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[7]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[8]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[9]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[10]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[11]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[12]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[13]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[14]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[15]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[16]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[17]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[18]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[19]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[20]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[21]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[22]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[23]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[24]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[25]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[26]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[27]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[31]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[28]' (FDRE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]'
+INFO: [Synth 8-3886] merging instance 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[29]' (FDSE) to 'inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_14/\inst/axi_lite_v1_0_M00_AXI_inst/axi_awaddr_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (i_14/\inst/axi_lite_v1_0_M00_AXI_inst/axi_awaddr_reg[1] )
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[31]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/expected_rdata_reg[30]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_awaddr_reg[0]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_awaddr_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[31]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_wdata_reg[30]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_araddr_reg[0]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_M00_AXI_inst/axi_araddr_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_bresp_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_araddr_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_araddr_reg[0]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_awaddr_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_awaddr_reg[0]) is unused and will be removed from module design_1_axi_lite_0_0.
+INFO: [Synth 8-3332] Sequential element (inst/axi_lite_v1_0_S01_AXI_inst/axi_rresp_reg[1]) is unused and will be removed from module design_1_axi_lite_0_0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 949.656 ; gain = 589.340
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 949.656 ; gain = 589.340
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY8 |    12|
+|2     |LUT1   |     8|
+|3     |LUT2   |    12|
+|4     |LUT3   |    17|
+|5     |LUT4   |    24|
+|6     |LUT5   |     3|
+|7     |LUT6   |    42|
+|8     |FDRE   |   262|
+|9     |FDSE   |     1|
++------+-------+------+
+
+Report Instance Areas: 
++------+-------------------------------+----------------------+------+
+|      |Instance                       |Module                |Cells |
++------+-------------------------------+----------------------+------+
+|1     |top                            |                      |   381|
+|2     |  inst                         |axi_lite_v1_0         |   381|
+|3     |    axi_lite_v1_0_M00_AXI_inst |axi_lite_v1_0_M00_AXI |   154|
+|4     |    axi_lite_v1_0_S01_AXI_inst |axi_lite_v1_0_S01_AXI |   227|
++------+-------------------------------+----------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 21 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+Synthesis Optimization Complete : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 951.289 ; gain = 590.973
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+110 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:03 ; elapsed = 00:00:12 . Memory (MB): peak = 1007.641 ; gain = 647.324
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Common 17-1381] The checkpoint 'c:/Users/wonder/Documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.runs/design_1_axi_lite_0_0_synth_1/design_1_axi_lite_0_0.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1278.445 ; gain = 270.805
+INFO: [Coretcl 2-1482] Added synthesis output to IP cache for IP c:/users/wonder/documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ip/design_1_axi_lite_0_0/design_1_axi_lite_0_0.xci
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+INFO: [Common 17-1381] The checkpoint 'c:/Users/wonder/Documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.runs/design_1_axi_lite_0_0_synth_1/design_1_axi_lite_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_axi_lite_0_0_utilization_synth.rpt -pb design_1_axi_lite_0_0_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.109 . Memory (MB): peak = 1282.438 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Jul 16 16:28:58 2024...

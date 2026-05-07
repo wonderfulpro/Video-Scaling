@@ -1,0 +1,189 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/wonder/Documents/vivadocreate/axi_stream_example/ip_repo/edit_axi_stream_v1_0.sim/sim_1/behav/modelsim
+vaxis_infrastructure_v1_1_0_cdc_handshake
+Z1 !s10a 1721116339
+Z2 !s110 1721116607
+!i10b 1
+!s100 >_A79PJBkGi2]nJCNXmMP3
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ig8:Ze6eg:3W1o2ki7izoD3
+R0
+Z4 w1721116339
+Z5 8../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_vl_rfs.v
+Z6 F../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_vl_rfs.v
+!i122 0
+L0 1265 56
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z9 !s108 1721116607.000000
+Z10 !s107 ../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_0.vh|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_vl_rfs.v|
+Z11 !s90 -64|-incr|-work|axis_infrastructure_v1_1_0|+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_vl_rfs.v|
+!i113 0
+Z12 o-64 -work axis_infrastructure_v1_1_0 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 !s92 -64 -work axis_infrastructure_v1_1_0 +incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl +incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 tCvgOpt 0
+vaxis_infrastructure_v1_1_0_clock_synchronizer
+R1
+R2
+!i10b 1
+!s100 BR^HWP=GRNmz[Ve0KQ=1o2
+R3
+IYHzbi4mQzeDlZ30J[ZBlA1
+R0
+R4
+R5
+R6
+!i122 0
+L0 1173 34
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vaxis_infrastructure_v1_1_0_mux_enc
+R1
+R2
+!i10b 1
+!s100 @UHW[Mo?I3Ph4Xa>9RPUj2
+R3
+I;19ImCHM4Lk_eW]n7K;]T3
+R0
+R4
+R5
+R6
+!i122 0
+L0 66 206
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vaxis_infrastructure_v1_1_0_util_aclken_converter
+R1
+R2
+!i10b 1
+!s100 5S]P]VXCHM?]YFCNfRNH40
+R3
+I8k;cD]RfZ:b2BWF<[jZ>i2
+R0
+R4
+R5
+R6
+!i122 0
+L0 337 194
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vaxis_infrastructure_v1_1_0_util_aclken_converter_wrapper
+R1
+R2
+!i10b 1
+!s100 ZU[E;G6RQ6:D[2cX5X8;Z2
+R3
+IWkmVRlfE3OT_IbP_40D7L1
+R0
+R4
+R5
+R6
+Z15 F../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_0.vh
+!i122 0
+L0 600 477
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vaxis_infrastructure_v1_1_0_util_axis2vector
+R1
+R2
+!i10b 1
+!s100 :_5Q=JJYKNWj3[IGeIWZj1
+R3
+IDBd<kZG9oYdcU`7U@zX841
+R0
+R4
+R5
+R6
+R15
+!i122 0
+L0 810 449
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vaxis_infrastructure_v1_1_0_util_vector2axis
+R1
+R2
+!i10b 1
+!s100 d>9ddGR0S6gffGHM>GUhF3
+R3
+I];6_NPgYQ;3?lAOc_8=ae1
+R0
+R4
+R5
+R6
+R15
+!i122 0
+L0 992 456
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14

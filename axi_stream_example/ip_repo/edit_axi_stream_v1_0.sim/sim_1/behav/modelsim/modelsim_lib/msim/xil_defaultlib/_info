@@ -1,0 +1,570 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/wonder/Documents/vivadocreate/axi_stream_example/ip_repo/edit_axi_stream_v1_0.sim/sim_1/behav/modelsim
+T_opt
+!s110 1721030285
+V0oTaYiG1^LZmo]9WNJ56^2
+Z1 04 6 4 work sim_tb fast 0
+Z2 04 4 4 work glbl fast 0
+=1-b44506b8d418-6694d68d-272-5b84
+o-quiet -auto_acc_if_foreign -work xil_defaultlib -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip +acc
+Z3 tCvgOpt 0
+n@_opt
+Z4 OL;O;2020.4;71
+R0
+T_opt1
+!s11d axi4stream_vip_pkg C:/modeltech64_2020.4/vivado2017.4_lib/xilinx_vip 1 axi4stream_vip_if 1 C:/modeltech64_2020.4/vivado2017.4_lib/xilinx_vip 
+!s110 1721117581
+VBNSK@3Gc5mK<V7Tm_088[3
+R1
+R2
+=1-7c214ae253c4-66962b8d-205-4bc0
+o-quiet -auto_acc_if_foreign -work xil_defaultlib -L xil_defaultlib -L xpm -L axis_infrastructure_v1_1_0 -L axis_protocol_checker_v1_2_1 -L axi4stream_vip_v1_1_1 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip +acc
+R3
+n@_opt1
+R4
+vaxi_stream_v1_0
+Z5 !s10a 1721116339
+Z6 !s110 1721116608
+!i10b 1
+!s100 H4S3K9X6Q26@>Y3of`PEO1
+Z7 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I9dh36KXodU<7:CV;XUbZd1
+R0
+Z8 w1721116339
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0.v
+!i122 6
+L0 4 72
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z11 !s108 1721116608.000000
+Z12 !s107 ../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/hdl/design_2_wrapper.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi_stream_0_0/sim/design_2_axi_stream_0_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v|
+Z13 !s90 -64|-incr|-work|xil_defaultlib|+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi_stream_0_0/sim/design_2_axi_stream_0_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/hdl/design_2_wrapper.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v|
+!i113 0
+Z14 o-64 -work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z15 !s92 -64 -work xil_defaultlib +incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl +incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+vaxi_stream_v1_0_M00_AXIS
+R5
+R6
+!i10b 1
+!s100 BeJoK8j4PL<g=>Zgf9V2;3
+R7
+IWS11hlafIL]XmeoZ4A<]01
+R0
+R8
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v
+!i122 6
+L0 4 225
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R3
+naxi_stream_v1_0_@m00_@a@x@i@s
+vaxi_stream_v1_0_S00_AXIS
+R5
+R6
+!i10b 1
+!s100 BRm0]L>PjmJIka2Tb7J_=1
+R7
+I28H<:@ci^J0?k7fZa?e;W3
+R0
+R8
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v
+!i122 6
+L0 4 164
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R3
+naxi_stream_v1_0_@s00_@a@x@i@s
+vdesign_1
+Z16 !s10a 1721023003
+Z17 !s110 1721030278
+!i10b 1
+!s100 2`3UPKI54;Oo[Dh`P`WJK2
+R7
+I;GKd2G4LNTLY6ce3;=?HV0
+R0
+Z18 w1721023003
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/sim/design_1.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/sim/design_1.v
+!i122 0
+L0 13 52
+R9
+R10
+r1
+!s85 0
+31
+Z19 !s108 1721030278.000000
+Z20 !s107 ../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/sim/design_1.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_1/sim/design_1_axi_stream_0_1.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_0/sim/design_1_axi_stream_0_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v|
+Z21 !s90 -64|-incr|-work|xil_defaultlib|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ipshared/74a1/hdl/axi_stream_v1_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_0/sim/design_1_axi_stream_0_0.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_1/sim/design_1_axi_stream_0_1.v|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/sim/design_1.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v|../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v|
+!i113 0
+R14
+R3
+vdesign_1_axi_stream_0_0
+R16
+R17
+!i10b 1
+!s100 E3`>eT>9C763<<oV84DDV3
+R7
+I?@H9jNE?3zf81[WO6TN`I1
+R0
+R18
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_0/sim/design_1_axi_stream_0_0.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_0/sim/design_1_axi_stream_0_0.v
+!i122 0
+Z22 L0 56 73
+R9
+R10
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 0
+R14
+R3
+vdesign_1_axi_stream_0_1
+R16
+R17
+!i10b 1
+!s100 oENS@WQVMLT;T>>MHgJzS2
+R7
+Izn7mn<8zOiZfk[03?ZAlm0
+R0
+R18
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_1/sim/design_1_axi_stream_0_1.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_stream_0_1/sim/design_1_axi_stream_0_1.v
+!i122 0
+R22
+R9
+R10
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 0
+R14
+R3
+vdesign_1_wrapper
+R16
+R17
+!i10b 1
+!s100 8P[RdzS^ClHG7kZkZX9gi3
+R7
+IYL358DIHSUh]k=5eT8^]L2
+R0
+R18
+8../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v
+F../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v
+!i122 0
+Z23 L0 12 13
+R9
+R10
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 0
+R14
+R3
+vdesign_2
+Z24 !s110 1721117576
+!i10b 1
+!s100 ^82dVh_5Jm1D:2cfGRT:Z3
+R7
+IZEdMF4k>AELXO<zL[849O2
+R0
+Z25 w1721117567
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v
+!i122 12
+L0 13 36
+R9
+R10
+r1
+!s85 0
+31
+Z26 !s108 1721117576.000000
+R12
+R13
+!i113 0
+R14
+R15
+R3
+vdesign_2_axi4stream_vip_0_0
+Z27 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R24
+!i10b 1
+!s100 iU]GV>nSB]o`N;gEZ9BC21
+R7
+I3cD3eXa>GlUm?NjnBk[1G0
+S1
+R0
+R25
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0.sv
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0.sv
+!i122 11
+L0 56 61
+R9
+R10
+r1
+!s85 0
+31
+R26
+!s107 ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0.sv|
+!s90 -64|-incr|-sv|-L|axi4stream_vip_v1_1_1|-L|xil_defaultlib|-L|xilinx_vip|-work|xil_defaultlib|+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0.sv|
+!i113 0
+Z28 o-64 -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z29 !s92 -64 -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib +incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl +incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+Xdesign_2_axi4stream_vip_0_0_pkg
+R27
+DXx10 xilinx_vip 18 xil_common_vip_pkg 0 22 9>NhEQ[ZG0kmbm=@SW9c_2
+DXx10 xilinx_vip 18 axi4stream_vip_pkg 0 22 :CK5L6[Lb_0]TDe6OF_3c1
+R24
+!i10b 1
+!s100 L>OnRhI70CU<d`A9c4]>M0
+R7
+IS[de;NZaL[J:g>EPVQ]Wg3
+S1
+R0
+R25
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0_pkg.sv
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0_pkg.sv
+!i122 10
+L0 8 0
+VS[de;NZaL[J:g>EPVQ]Wg3
+R10
+r1
+!s85 0
+31
+!s108 1721117575.000000
+!s107 ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0_pkg.sv|
+!s90 -64|-incr|-sv|-L|axi4stream_vip_v1_1_1|-L|xil_defaultlib|-L|xilinx_vip|-work|xil_defaultlib|+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0_pkg.sv|
+!i113 0
+R28
+R29
+R3
+vdesign_2_axi_stream_0_0
+R5
+R6
+!i10b 1
+!s100 =:<Fg]Gf[=>4Y2m:T=4YQ0
+R7
+I?lJM9WLNhGG6o^hl4>[Z[3
+R0
+R8
+8../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi_stream_0_0/sim/design_2_axi_stream_0_0.v
+F../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi_stream_0_0/sim/design_2_axi_stream_0_0.v
+!i122 6
+R22
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R3
+vdesign_2_wrapper
+R24
+!i10b 1
+!s100 GR;O=6S]d[Y:7J]]`5efC1
+R7
+I8SBf[^0^QA3J9CAmjUjW23
+R0
+R25
+8../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/hdl/design_2_wrapper.v
+F../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/hdl/design_2_wrapper.v
+!i122 12
+R23
+R9
+R10
+r1
+!s85 0
+31
+R26
+R12
+R13
+!i113 0
+R14
+R15
+R3
+vglbl
+R24
+!i10b 1
+!s100 DCW3=ePZ4oEojGg2KL;HS0
+R7
+ITNN_cbZIG@:>zYe@^CH>f0
+R0
+w1513215259
+8glbl.v
+Fglbl.v
+!i122 13
+L0 6 65
+R9
+R10
+r1
+!s85 0
+31
+R26
+!s107 glbl.v|
+!s90 -work|xil_defaultlib|glbl.v|
+!i113 0
+o-work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+vsim_tb
+!s10a 1721116722
+!s110 1721116746
+!i10b 1
+!s100 Ub::>?HOen`?g<d=4fF<m2
+R7
+IF_i4:TIDK`4@dfS7QmhcL0
+R0
+w1721116722
+8../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v
+F../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v
+!i122 8
+L0 23 30
+R9
+R10
+r1
+!s85 0
+31
+!s108 1721116746.000000
+R12
+R13
+!i113 0
+R14
+R15
+R3
+vxpm_cdc_array_single
+Z30 !s10a 1513401010
+R27
+Z31 !s110 1721116607
+!i10b 1
+!s100 bh;O2L27KHW87SY<LWjm33
+R7
+I16=TOYZ36;JXB68A2fJg[1
+S1
+R0
+Z32 w1513401010
+Z33 8C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv
+Z34 FC:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv
+!i122 3
+L0 966 74
+R9
+R10
+r1
+!s85 0
+31
+Z35 !s108 1721116606.000000
+Z36 !s107 C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv|
+Z37 !s90 -64|-incr|-sv|-L|axi4stream_vip_v1_1_1|-L|xil_defaultlib|-L|xilinx_vip|-work|xil_defaultlib|+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv|
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_async_rst
+R30
+R27
+R31
+!i10b 1
+!s100 B[B:i=E<MZ3eFLIZibnCm0
+R7
+IcBV4CdbWm9a>_QAz1ASTL1
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 1177 100
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_gray
+R30
+R27
+R31
+!i10b 1
+!s100 7GHTHBBV]f4@gQ9n`W0U11
+R7
+ICDfc7VFkhPc:ZFFcMCdd;3
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 300 194
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_handshake
+R30
+R27
+R31
+!i10b 1
+!s100 MPhXMOM`Tj5WCMLQgAdAN0
+R7
+Id^8Z69LXz[P=m1U6`Pg2K0
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 500 254
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_pulse
+R30
+R27
+R31
+!i10b 1
+!s100 Pm:VKFbhe0dXbCz:PSmGa2
+R7
+Indamcj2Y]6E:^I5ZB8;c93
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 762 199
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_single
+R30
+R27
+R31
+!i10b 1
+!s100 U3kf<`z3QjIVmgT9BbbTn3
+R7
+I?TkZSXXTWb_a[;nPK@Fhn2
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 153 141
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3
+vxpm_cdc_sync_rst
+R30
+R27
+R31
+!i10b 1
+!s100 [jA:QIomMhAb4KiP8V@>00
+R7
+I=Edn?jgIV4EQYJo0TSbLS1
+S1
+R0
+R32
+R33
+R34
+!i122 3
+L0 1045 127
+R9
+R10
+r1
+!s85 0
+31
+R35
+R36
+R37
+!i113 0
+R28
+R29
+R3

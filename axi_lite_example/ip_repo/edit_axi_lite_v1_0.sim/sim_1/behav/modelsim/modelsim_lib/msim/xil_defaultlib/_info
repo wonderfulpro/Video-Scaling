@@ -1,0 +1,277 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/wonder/Documents/vivadocreate/axi_lite_example/ip_repo/edit_axi_lite_v1_0.sim/sim_1/behav/modelsim
+T_opt
+!s11d axi_vip_pkg C:/modeltech64_2020.4/vivado2017.4_lib/xilinx_vip 1 axi_vip_if 1 C:/modeltech64_2020.4/vivado2017.4_lib/xilinx_vip 
+!s110 1721119074
+V5Nm20NWTF?`Bb<38kYU`k1
+04 6 4 work sim_tb fast 0
+04 4 4 work glbl fast 0
+=1-7c214ae253c4-66963162-1f7-2ee0
+o-quiet -auto_acc_if_foreign -work xil_defaultlib -L axi_infrastructure_v1_1_0 -L smartconnect_v1_0 -L axi_protocol_checker_v2_0_1 -L xil_defaultlib -L axi_vip_v1_1_1 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+vaxi_lite_v1_0
+Z2 !s10a 1721118512
+Z3 !s110 1721118931
+!i10b 1
+!s100 EZD7?V[9;D::NAoSh[OP11
+Z4 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ic]P70a3Pmcl:o]WOiUIgz2
+R0
+Z5 w1721118512
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v
+!i122 2
+L0 4 142
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z8 !s108 1721118931.000000
+Z9 !s107 ../../../../edit_axi_lite_v1_0.srcs/sources_1/new/sim_tb.v|../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/sim/design_1.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_lite_0_0/sim/design_1_axi_lite_0_0.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v|
+Z10 !s90 -64|-incr|-work|xil_defaultlib|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/ec67/hdl|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_lite_0_0/sim/design_1_axi_lite_0_0.v|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/sim/design_1.v|../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v|../../../../edit_axi_lite_v1_0.srcs/sources_1/new/sim_tb.v|
+!i113 0
+Z11 o-64 -work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 -64 -work xil_defaultlib +incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/ec67/hdl +incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog +incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vaxi_lite_v1_0_M00_AXI
+R2
+R3
+!i10b 1
+!s100 TH3KUf8b:JVJ>F3c8oiLC3
+R4
+Ib;JbM3ajI]JGH6z83WlF<1
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_M00_AXI.v
+!i122 2
+L0 4 711
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+naxi_lite_v1_0_@m00_@a@x@i
+vaxi_lite_v1_0_S01_AXI
+R2
+R3
+!i10b 1
+!s100 8E[PP=S<UM58AIU;73VlW3
+R4
+I=F`b@R=62kn3RSZK`PY>63
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ipshared/69af/hdl/axi_lite_v1_0_S01_AXI.v
+!i122 2
+L0 4 401
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+naxi_lite_v1_0_@s01_@a@x@i
+vdesign_1
+R2
+R3
+!i10b 1
+!s100 ^QLk2CF]jIhQ@:1g3?EH42
+R4
+I38z0<65ezQCbMokN_7hhb2
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/sim/design_1.v
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/sim/design_1.v
+!i122 2
+L0 13 139
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+vdesign_1_axi_lite_0_0
+R2
+R3
+!i10b 1
+!s100 Ok^e2zYB734eH]P^k[2fc0
+R4
+Ih_ZGPD^n4f=AKnT`dd3CT2
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_lite_0_0/sim/design_1_axi_lite_0_0.v
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_lite_0_0/sim/design_1_axi_lite_0_0.v
+!i122 2
+L0 56 202
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+vdesign_1_axi_vip_0_0
+R2
+Z13 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R3
+!i10b 1
+!s100 1?:^=]g3:ez=XYTOojOC[0
+R4
+IA=b1<BWWU]MVg7fSmSJ8G1
+S1
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0.sv
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0.sv
+!i122 1
+L0 56 248
+R6
+R7
+r1
+!s85 0
+31
+R8
+!s107 ../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0.sv|
+!s90 -64|-incr|-sv|-L|smartconnect_v1_0|-L|axi_protocol_checker_v2_0_1|-L|axi_vip_v1_1_1|-L|xil_defaultlib|-L|xilinx_vip|-work|xil_defaultlib|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/ec67/hdl|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0.sv|
+!i113 0
+Z14 o-64 -sv -L smartconnect_v1_0 -L axi_protocol_checker_v2_0_1 -L axi_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z15 !s92 -64 -sv -L smartconnect_v1_0 -L axi_protocol_checker_v2_0_1 -L axi_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib +incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/ec67/hdl +incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog +incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+Xdesign_1_axi_vip_0_0_pkg
+R2
+R13
+DXx10 xilinx_vip 18 xil_common_vip_pkg 0 22 9>NhEQ[ZG0kmbm=@SW9c_2
+DXx10 xilinx_vip 11 axi_vip_pkg 0 22 YX29`d]mJc323dEO4;0MK0
+R3
+!i10b 1
+!s100 LCaS^ilL8hh[hKOEn;lTL1
+R4
+IgciHjVo60c[n^YaEJEYA41
+S1
+R0
+R5
+8../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0_pkg.sv
+F../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0_pkg.sv
+!i122 0
+L0 5 0
+VgciHjVo60c[n^YaEJEYA41
+R7
+r1
+!s85 0
+31
+R8
+!s107 ../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0_pkg.sv|
+!s90 -64|-incr|-sv|-L|smartconnect_v1_0|-L|axi_protocol_checker_v2_0_1|-L|axi_vip_v1_1_1|-L|xil_defaultlib|-L|xilinx_vip|-work|xil_defaultlib|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/ec67/hdl|+incdir+../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/ipshared/02c8/hdl/verilog|+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include|../../../../edit_axi_lite_v1_0.ip_user_files/bd/design_1/ip/design_1_axi_vip_0_0/sim/design_1_axi_vip_0_0_pkg.sv|
+!i113 0
+R14
+R15
+R1
+vdesign_1_wrapper
+R2
+R3
+!i10b 1
+!s100 OOmW_PUPhNN9dIfdNg=5h2
+R4
+I;;?]GO<`7PJbHXFWR=^5I2
+R0
+R5
+8../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v
+F../../../../edit_axi_lite_v1_0.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v
+!i122 2
+L0 12 17
+R6
+R7
+r1
+!s85 0
+31
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R1
+vglbl
+!s110 1721119070
+!i10b 1
+!s100 DCW3=ePZ4oEojGg2KL;HS0
+R4
+ITNN_cbZIG@:>zYe@^CH>f0
+R0
+w1513215259
+8glbl.v
+Fglbl.v
+!i122 5
+L0 6 65
+R6
+R7
+r1
+!s85 0
+31
+!s108 1721119070.000000
+!s107 glbl.v|
+!s90 -work|xil_defaultlib|glbl.v|
+!i113 0
+o-work xil_defaultlib -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vsim_tb
+!s110 1721119068
+!i10b 1
+!s100 AHFdEnA^E5NeSFTR8E2Ne1
+R4
+IQ`Z`j]SHhL56In1Zga[`:1
+R0
+w1721119060
+8../../../../edit_axi_lite_v1_0.srcs/sources_1/new/sim_tb.v
+F../../../../edit_axi_lite_v1_0.srcs/sources_1/new/sim_tb.v
+!i122 4
+L0 23 25
+R6
+R7
+r1
+!s85 0
+31
+!s108 1721119068.000000
+R9
+R10
+!i113 0
+R11
+R12
+R1

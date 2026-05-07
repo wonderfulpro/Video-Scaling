@@ -1,0 +1,68 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Thu Jul 18 13:34:20 2024
+# Process ID: 22288
+# Current directory: C:/Users/wonder/Documents/vivadocreate/camera_change/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17024 C:\Users\wonder\Documents\vivadocreate\camera_change\project_1\project_1.xpr
+# Log file: C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/vivado.log
+# Journal file: C:/Users/wonder/Documents/vivadocreate/camera_change/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/project_1.srcs/sources_1/new/test_tb.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property target_simulator ModelSim [current_project]
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+set_property target_simulator XSim [current_project]
+launch_simulation
+launch_simulation
+source test_tb.tcl
+set_property target_simulator ModelSim [current_project]
+close_sim
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+close_project
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_2/project_2.xpr
+update_compile_order -fileset sources_1
+close [ open C:/Users/wonder/Documents/vivadocreate/camera_change/project_2/project_2.srcs/sources_1/new/test_tb.v w ]
+add_files C:/Users/wonder/Documents/vivadocreate/camera_change/project_2/project_2.srcs/sources_1/new/test_tb.v
+update_compile_order -fileset sources_1
+launch_simulation
+source top_module.tcl
+set_property target_simulator ModelSim [current_project]
+set_property top test_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+set_property target_simulator XSim [current_project]
+launch_simulation
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+close_project
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+close_project
+close_sim
+close_project
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+open_project C:/Users/wonder/Documents/vivadocreate/camera_change/project_2/project_2.xpr
+update_compile_order -fileset sources_1
+current_project project_1
+current_project project_2
+close_project
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_simulation -install_path C:/modeltech64_2020.4/win64
+launch_simulation -install_path C:/modeltech64_2020.4/win64

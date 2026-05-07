@@ -1,0 +1,158 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {sim_tb_simulate.do}
+# vsim -voptargs=""+acc"" -L axi_infrastructure_v1_1_0 -L smartconnect_v1_0 -L axi_protocol_checker_v2_0_1 -L xil_defaultlib -L axi_vip_v1_1_1 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -lib xil_defaultlib xil_defaultlib.sim_tb xil_defaultlib.glbl 
+# Start time: 16:37:54 on Jul 16,2024
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10017) vopt and vlog detected inconsistent ordering of options -L xil_defaultlib and -L axi_vip_v1_1_1 for design-unit 'design_1_axi_vip_0_0'. vopt will ignore the ordering that was given to vlog.
+# ** Warning: (vopt-10017) vopt and vlog detected inconsistent ordering of options -L xil_defaultlib and -L axi_vip_v1_1_1 for design-unit 'axi_vip_v1_1_1_top'. vopt will ignore the ordering that was given to vlog.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1124): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1145): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1166): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1174): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1205): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1233): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1285): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1318): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1333): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1346): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1359): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1372): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1385): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1398): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1411): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1424): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1437): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1450): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1463): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1661): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1672): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1683): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1694): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1705): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1716): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1727): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1738): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1749): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1760): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1771): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1957): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1972): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1985): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(1998): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2043): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2054): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2065): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2182): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2280): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2436): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2588): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2679): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2820): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2846): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2891): No trigger event inferred in disable expression.
+# ** Warning: (vopt-13361) C:\Xilinx\Vivado\2017.4\data\xilinx_vip\hdl\axi_vip_axi4pc.sv(2913): No trigger event inferred in disable expression.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=48.
+# Loading work.sim_tb(fast)
+# Loading work.design_1_wrapper(fast)
+# Loading work.design_1(fast)
+# Loading work.design_1_axi_lite_0_0(fast)
+# Loading work.axi_lite_v1_0(fast)
+# Loading work.axi_lite_v1_0_M00_AXI(fast)
+# Loading work.axi_lite_v1_0_S01_AXI(fast)
+# Loading sv_std.std
+# Loading work.design_1_axi_vip_0_0(fast)
+# Loading axi_vip_v1_1_1.axi_vip_v1_1_1_top(fast)
+# Loading xilinx_vip.axi_vip_if(fast)
+# Loading xilinx_vip.xil_common_vip_pkg(fast)
+# Loading xilinx_vip.axi_vip_pkg(fast)
+# Loading xilinx_vip.axi_vip_if_sv_unit(fast)
+# Loading xilinx_vip.axi_vip_if(fast__2)
+# Loading xilinx_vip.axi_vip_axi4pc(fast__1)
+# Loading work.glbl(fast)
+# 1
+# 1
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# XilinxAXIVIP: Found at Path: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst
+# This AXI VIP is in passthrough mode
+# ** Error: Pre-reset violation: AXI4_ERRM_AWVALID_X: When not in reset, a value of X on AWVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_AWREADY_X: When not in reset, a value of X on AWREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_WVALID_X: When not in reset, a value of X on WVALID is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_WREADY_X: When not in reset, a value of X on WREADY is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_BREADY_X: When not in reset, a value of X on BREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_BVALID_X: When not in reset, a value of X on BVALID is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_ARVALID_X: When not in reset, a value of X on ARVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_ARREADY_X: When not in reset, a value of X on ARREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_RREADY_X: When not in reset, a value of X on RREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_RVALID_X: When not in reset, a value of X on RVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+add wave -position insertpoint sim:/sim_tb/design_1_wrapper_u0/design_1_i/axi_vip_0/*
+add wave -position insertpoint sim:/sim_tb/design_1_wrapper_u0/design_1_i/axi_lite_0/*
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=48.
+# Loading work.sim_tb(fast)
+# Loading work.design_1_wrapper(fast)
+# Loading work.design_1(fast)
+# Loading work.design_1_axi_lite_0_0(fast)
+# Loading work.axi_lite_v1_0(fast)
+# Loading work.axi_lite_v1_0_M00_AXI(fast)
+# Loading work.axi_lite_v1_0_S01_AXI(fast)
+# Loading work.design_1_axi_vip_0_0(fast)
+# Loading axi_vip_v1_1_1.axi_vip_v1_1_1_top(fast)
+# Loading xilinx_vip.axi_vip_if(fast)
+# Loading xilinx_vip.xil_common_vip_pkg(fast)
+# Loading xilinx_vip.axi_vip_pkg(fast)
+# Loading xilinx_vip.axi_vip_if_sv_unit(fast)
+# Loading xilinx_vip.axi_vip_if(fast__2)
+# Loading xilinx_vip.axi_vip_axi4pc(fast__1)
+# Loading work.glbl(fast)
+run 1ms
+# XilinxAXIVIP: Found at Path: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst
+# This AXI VIP is in passthrough mode
+# ** Error: Pre-reset violation: AXI4_ERRM_AWVALID_X: When not in reset, a value of X on AWVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_AWREADY_X: When not in reset, a value of X on AWREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_WVALID_X: When not in reset, a value of X on WVALID is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_WREADY_X: When not in reset, a value of X on WREADY is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_BREADY_X: When not in reset, a value of X on BREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_BVALID_X: When not in reset, a value of X on BVALID is not permitted. Spec: section A3.2.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_ARVALID_X: When not in reset, a value of X on ARVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_ARREADY_X: When not in reset, a value of X on ARREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRM_RREADY_X: When not in reset, a value of X on RREADY is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# ** Error: Pre-reset violation: AXI4_ERRS_RVALID_X: When not in reset, a value of X on RVALID is not permitted. Spec: section A3.1.2.
+#    Time: 10 ns Started: 10 ns  Scope: sim_tb.design_1_wrapper_u0.design_1_i.axi_vip_0.inst.IF.PC.arm_amba4_pc_msg_err File: C:/Xilinx/Vivado/2017.4/data/xilinx_vip/hdl/axi_vip_axi4pc.sv Line: 728
+# Executing Axi4 End Of Simulation checks
+# End time: 16:38:54 on Jul 16,2024, Elapsed time: 0:01:00
+# Errors: 10, Warnings: 48

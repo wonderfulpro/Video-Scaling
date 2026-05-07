@@ -1,0 +1,18 @@
+{
+   ExpandedHierarchyInLayout: "",
+   guistr: "# # String gsaved with Nlview 6.6.11  2017-06-12 bk=1.3860 VDI=40 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port m00_axi_aresetn_0 -pg 1 -y -60 -defaultsOSRD
+preplace port m00_axi_aclk_0 -pg 1 -y -80 -defaultsOSRD
+preplace port m00_axi_init_axi_txn_0 -pg 1 -y -40 -defaultsOSRD
+preplace inst cameraaxi_0 -pg 1 -lvl 2 -y -10 -defaultsOSRD
+preplace inst cameraaxi_1 -pg 1 -lvl 1 -y -50 -defaultsOSRD
+preplace netloc cameraaxi_0_M00_AXI 1 0 3 -10 50 310J -110 660
+preplace netloc cameraaxi_1_M00_AXI 1 1 1 340
+preplace netloc m00_axi_init_axi_txn_0_1 1 0 2 -40J 80 340
+preplace netloc m00_axi_aresetn_0_1 1 0 2 -30 70 330
+preplace netloc Net 1 0 2 -20 60 320
+levelinfo -pg 1 -60 150 500 700 -top -150 -bot 280
+",
+}
+

@@ -1,0 +1,147 @@
+# do {sim_tb_compile.do}
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/work".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/xil_defaultlib".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/xpm".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/axis_infrastructure_v1_1_0".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/axis_protocol_checker_v1_2_1".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/axi4stream_vip_v1_1_1".
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap xil_defaultlib modelsim_lib/msim/xil_defaultlib 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap xpm modelsim_lib/msim/xpm 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap axis_infrastructure_v1_1_0 modelsim_lib/msim/axis_infrastructure_v1_1_0 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap axis_protocol_checker_v1_2_1 modelsim_lib/msim/axis_protocol_checker_v1_2_1 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap axi4stream_vip_v1_1_1 modelsim_lib/msim/axi4stream_vip_v1_1_1 
+# Modifying modelsim.ini
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:54 on Jul 16,2024
+# vlog -64 -incr -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv 
+# -- Skipping module xpm_cdc_single
+# -- Skipping module xpm_cdc_gray
+# -- Skipping module xpm_cdc_handshake
+# -- Skipping module xpm_cdc_pulse
+# -- Skipping module xpm_cdc_array_single
+# -- Skipping module xpm_cdc_sync_rst
+# -- Skipping module xpm_cdc_async_rst
+# 
+# Top level modules:
+# 	xpm_cdc_gray
+# 	xpm_cdc_handshake
+# 	xpm_cdc_pulse
+# 	xpm_cdc_array_single
+# 	xpm_cdc_sync_rst
+# 	xpm_cdc_async_rst
+# End time: 16:12:54 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vcom-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vcom 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:54 on Jul 16,2024
+# vcom -64 -93 -work xpm C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_VCOMP.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package VCOMPONENTS
+# End time: 16:12:54 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:54 on Jul 16,2024
+# vlog -64 -incr -work axis_infrastructure_v1_1_0 "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl/axis_infrastructure_v1_1_vl_rfs.v 
+# -- Skipping module axis_infrastructure_v1_1_0_mux_enc
+# -- Skipping module axis_infrastructure_v1_1_0_util_aclken_converter
+# -- Skipping module axis_infrastructure_v1_1_0_util_aclken_converter_wrapper
+# -- Skipping module axis_infrastructure_v1_1_0_util_axis2vector
+# -- Skipping module axis_infrastructure_v1_1_0_util_vector2axis
+# -- Skipping module axis_infrastructure_v1_1_0_clock_synchronizer
+# -- Skipping module axis_infrastructure_v1_1_0_cdc_handshake
+# 
+# Top level modules:
+# 	axis_infrastructure_v1_1_0_mux_enc
+# 	axis_infrastructure_v1_1_0_util_aclken_converter_wrapper
+# 	axis_infrastructure_v1_1_0_clock_synchronizer
+# 	axis_infrastructure_v1_1_0_cdc_handshake
+# End time: 16:12:54 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:54 on Jul 16,2024
+# vlog -64 -incr -work axis_protocol_checker_v1_2_1 "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/2b14/hdl/axis_protocol_checker_v1_2_vl_rfs.v 
+# -- Skipping module axis_protocol_checker_v1_2_1_asr_inline
+# -- Skipping module axis_protocol_checker_v1_2_1_reporter
+# -- Skipping module axis_protocol_checker_v1_2_1_top
+# 
+# Top level modules:
+# 	axis_protocol_checker_v1_2_1_top
+# End time: 16:12:54 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:55 on Jul 16,2024
+# vlog -64 -incr -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0_pkg.sv 
+# -- Compiling package design_2_axi4stream_vip_0_0_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 16:12:56 on Jul 16,2024, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:56 on Jul 16,2024
+# vlog -64 -incr -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work axi4stream_vip_v1_1_1 "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/fb40/hdl/axi4stream_vip_v1_1_vl_rfs.sv 
+# -- Skipping module axi4stream_vip_v1_1_1_top
+# 
+# Top level modules:
+# 	axi4stream_vip_v1_1_1_top
+# End time: 16:12:56 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:56 on Jul 16,2024
+# vlog -64 -incr -sv -L axi4stream_vip_v1_1_1 -L xil_defaultlib -L xilinx_vip -work xil_defaultlib "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi4stream_vip_0_0/sim/design_2_axi4stream_vip_0_0.sv 
+# -- Compiling module design_2_axi4stream_vip_0_0
+# 
+# Top level modules:
+# 	design_2_axi4stream_vip_0_0
+# End time: 16:12:56 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:56 on Jul 16,2024
+# vlog -64 -incr -work xil_defaultlib "+incdir+../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/ipshared/0ab1/hdl" "+incdir+C:/Xilinx/Vivado/2017.4/data/xilinx_vip/include" ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_M00_AXIS.v ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0_S00_AXIS.v ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ipshared/74a1/hdl/axi_stream_v1_0.v ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/ip/design_2_axi_stream_0_0/sim/design_2_axi_stream_0_0.v ../../../../edit_axi_stream_v1_0.ip_user_files/bd/design_2/sim/design_2.v ../../../../edit_axi_stream_v1_0.srcs/sources_1/bd/design_2/hdl/design_2_wrapper.v ../../../../edit_axi_stream_v1_0.srcs/sources_1/new/sim_tb.v 
+# -- Skipping module axi_stream_v1_0_M00_AXIS
+# -- Skipping module axi_stream_v1_0_S00_AXIS
+# -- Skipping module axi_stream_v1_0
+# -- Skipping module design_2_axi_stream_0_0
+# -- Compiling module design_2
+# -- Compiling module design_2_wrapper
+# -- Skipping module sim_tb
+# 
+# Top level modules:
+# 	sim_tb
+# End time: 16:12:56 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 16:12:56 on Jul 16,2024
+# vlog -work xil_defaultlib glbl.v 
+# -- Compiling module glbl
+# 
+# Top level modules:
+# 	glbl
+# End time: 16:12:56 on Jul 16,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

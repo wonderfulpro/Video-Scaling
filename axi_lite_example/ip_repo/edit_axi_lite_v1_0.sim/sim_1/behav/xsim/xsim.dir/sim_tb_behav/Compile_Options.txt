@@ -1,0 +1,1 @@
+-wto "957a468910a94f17a7aba485a9030484" --incr --debug "typical" --relax --mt "2" -L "axi_infrastructure_v1_1_0" -L "smartconnect_v1_0" -L "axi_protocol_checker_v2_0_1" -L "xil_defaultlib" -L "axi_vip_v1_1_1" -L "xilinx_vip" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" --snapshot "sim_tb_behav" "xil_defaultlib.sim_tb" "xil_defaultlib.glbl" -log "elaborate.log" 

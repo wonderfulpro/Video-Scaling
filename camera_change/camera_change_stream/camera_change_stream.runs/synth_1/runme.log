@@ -1,0 +1,101 @@
+
+*** Running vivado
+    with args -log sim_tb.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sim_tb.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source sim_tb.tcl -notrace
+Command: synth_design -top sim_tb -part xcku060-ffva1156-2-i
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcku060'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcku060'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 7824 
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 393.117 ; gain = 103.129
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'sim_tb' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/sim_tb.v:23]
+INFO: [Synth 8-638] synthesizing module 'top_module' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/top_module.v:23]
+INFO: [Synth 8-638] synthesizing module 'dvp_receiver' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dvp_receiver.v:23]
+WARNING: [Synth 8-5788] Register dvp_in_tready_reg_reg in module dvp_receiver is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dvp_receiver.v:46]
+INFO: [Synth 8-256] done synthesizing module 'dvp_receiver' (1#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dvp_receiver.v:23]
+INFO: [Synth 8-638] synthesizing module 'fifo_video' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/fifo_video.v:23]
+	Parameter FIFO_DEPTH bound to: 1024 - type: integer 
+WARNING: [Synth 8-5788] Register fifo_mem_reg in module fifo_video is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_pclk_reg in module fifo_video is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_href_reg in module fifo_video is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_vsync_reg in module fifo_video is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_mem_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_pclk_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_pclk_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_href_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_href_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_vsync_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_vsync_reg" dissolved into registers
+INFO: [Synth 8-256] done synthesizing module 'fifo_video' (2#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/fifo_video.v:23]
+INFO: [Synth 8-638] synthesizing module 'axi_stream_master' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/axi_stream_master.v:23]
+INFO: [Synth 8-256] done synthesizing module 'axi_stream_master' (3#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/axi_stream_master.v:23]
+INFO: [Synth 8-638] synthesizing module 'dma_storage' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dma_storage.v:21]
+	Parameter DEPTH bound to: 10000 - type: integer 
+	Parameter countpri bound to: 10 - type: integer 
+	Parameter IDLE bound to: 2'b00 
+	Parameter WRITE bound to: 2'b01 
+	Parameter READ bound to: 2'b10 
+	Parameter WRITE_READ bound to: 2'b11 
+INFO: [Synth 8-226] default block is never used [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dma_storage.v:73]
+INFO: [Synth 8-226] default block is never used [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dma_storage.v:132]
+INFO: [Synth 8-256] done synthesizing module 'dma_storage' (4#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/dma_storage.v:21]
+INFO: [Synth 8-638] synthesizing module 'axi_dma_reader' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/axi_dma_reader.v:23]
+INFO: [Synth 8-256] done synthesizing module 'axi_dma_reader' (5#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/axi_dma_reader.v:23]
+INFO: [Synth 8-638] synthesizing module 'fifo_change' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/fifo_change.v:23]
+	Parameter FIFO_DEPTH bound to: 1024 - type: integer 
+WARNING: [Synth 8-5788] Register fifo_mem_reg in module fifo_change is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_pclk_reg in module fifo_change is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_href_reg in module fifo_change is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-5788] Register fifo_vsync_reg in module fifo_change is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code 
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_mem_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_mem_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_pclk_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_pclk_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_href_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_href_reg" dissolved into registers
+WARNING: [Synth 8-4767] Trying to implement RAM 'fifo_vsync_reg' in registers. Block RAM or DRAM implementation is not possible; see log for reasons.
+Reason is one or more of the following :
+	1: RAM is sensitive to asynchronous reset signal. this RTL style is not supported. 
+RAM "fifo_vsync_reg" dissolved into registers
+INFO: [Synth 8-256] done synthesizing module 'fifo_change' (6#1) [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/fifo_change.v:23]
+INFO: [Synth 8-638] synthesizing module 'video_scale_down_bilinear' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/video_scale_down_bilinear.v:23]
+INFO: [Synth 8-638] synthesizing module 'bilinear_calculation' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/bilinear_calculation.v:23]
+ERROR: [Synth 8-91] ambiguous clock in event control [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/bilinear_calculation.v:76]
+ERROR: [Synth 8-285] failed synthesizing module 'bilinear_calculation' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/bilinear_calculation.v:23]
+ERROR: [Synth 8-285] failed synthesizing module 'video_scale_down_bilinear' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/video_scale_down_bilinear.v:23]
+ERROR: [Synth 8-285] failed synthesizing module 'top_module' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/top_module.v:23]
+ERROR: [Synth 8-285] failed synthesizing module 'sim_tb' [C:/Users/wonder/Documents/vivadocreate/camera_change/camera_change_stream/camera_change_stream.srcs/sources_1/new/sim_tb.v:23]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 995.148 ; gain = 705.160
+---------------------------------------------------------------------------------
+synthesize failed
+INFO: [Common 17-83] Releasing license: Synthesis
+20 Infos, 17 Warnings, 0 Critical Warnings and 6 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Vivado Synthesis failed
+INFO: [Common 17-206] Exiting Vivado at Wed Jul  9 13:27:50 2025...

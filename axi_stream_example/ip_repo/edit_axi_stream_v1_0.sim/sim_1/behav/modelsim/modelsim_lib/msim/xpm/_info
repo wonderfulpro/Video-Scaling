@@ -1,0 +1,33 @@
+m255
+K4
+z2
+!s11e vcom 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/wonder/Documents/vivadocreate/axi_stream_example/ip_repo/edit_axi_stream_v1_0.sim/sim_1/behav/modelsim
+Pvcomponents
+DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 2
+w1513401010
+R0
+8C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_VCOMP.vhd
+FC:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_VCOMP.vhd
+l0
+L11 1
+VFdU1CN4`SDjf=>MMo;EDB2
+!s100 [DM[BbU5;C2]491Yn=bim3
+OL;C;2020.4;71
+31
+!s110 1721117574
+!i10b 1
+!s108 1721117574.000000
+!s90 -64|-93|-work|xpm|C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_VCOMP.vhd|
+!s107 C:/Xilinx/Vivado/2017.4/data/ip/xpm/xpm_VCOMP.vhd|
+!i113 0
+o-64 -93 -work xpm
+tExplicit 1 CvgOpt 0

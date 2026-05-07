@@ -1,0 +1,108 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {sim_tb_simulate.do}
+# vsim -voptargs=""+acc"" -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm -lib xil_defaultlib xil_defaultlib.sim_tb xil_defaultlib.glbl 
+# Start time: 13:28:38 on Jul 09,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading work.sim_tb(fast)
+# Loading work.top_module(fast)
+# Loading work.dvp_receiver(fast)
+# Loading work.fifo_video(fast)
+# Loading work.axi_stream_master(fast)
+# Loading work.dma_storage(fast)
+# Loading work.axi_dma_reader(fast)
+# Loading work.fifo_change(fast)
+# Loading work.video_scale_down_bilinear(fast)
+# Loading work.bilinear_calculation(fast)
+# Loading work.virtual_coordinate(fast)
+# Loading work.ram_ctrl(fast)
+# Loading work.line_buf(fast)
+# Loading work.dvp_sender(fast)
+# Loading work.glbl(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram1 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 112
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram1 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 112
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram2 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 127
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram2 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 127
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram3 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 142
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram3 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 142
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram4 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 157
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram4 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 157
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram5 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 172
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram5 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 172
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram6 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 187
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram6 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 187
+# 1
+# 1
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+add wave -position insertpoint sim:/sim_tb/top_module/*
+add wave -position insertpoint sim:/sim_tb/top_module/dvp_sender_inst/*
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading work.sim_tb(fast)
+# Loading work.top_module(fast)
+# Loading work.dvp_receiver(fast)
+# Loading work.fifo_video(fast)
+# Loading work.axi_stream_master(fast)
+# Loading work.dma_storage(fast)
+# Loading work.axi_dma_reader(fast)
+# Loading work.fifo_change(fast)
+# Loading work.video_scale_down_bilinear(fast)
+# Loading work.bilinear_calculation(fast)
+# Loading work.virtual_coordinate(fast)
+# Loading work.ram_ctrl(fast)
+# Loading work.line_buf(fast)
+# Loading work.dvp_sender(fast)
+# Loading work.glbl(fast)
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram1 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 112
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram1 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 112
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram2 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 127
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram2 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 127
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram3 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 142
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram3 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 142
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram4 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 157
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram4 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 157
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram5 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 172
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram5 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 172
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'waddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(26).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram6 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 187
+# ** Warning: (vsim-3015) [PCDPC] - Port size (1) does not match connection size (32) for port 'raddren'. The port definition is at: ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v(30).
+#    Time: 0 ps  Iteration: 0  Instance: /sim_tb/top_module/video_scale_down_bilinear_inst/ins_ram_ctrl/line_ram6 File: ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v Line: 187
+run
+# End time: 13:29:21 on Jul 09,2025, Elapsed time: 0:00:43
+# Errors: 0, Warnings: 12

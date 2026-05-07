@@ -1,0 +1,42 @@
+# do {sim_tb_compile.do}
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/work".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim".
+# Errors: 0, Warnings: 1
+# ** Warning: (vlib-34) Library already exists at "modelsim_lib/msim/xil_defaultlib".
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vmap 2020.4 Lib Mapping Utility 2020.10 Oct 13 2020
+# vmap xil_defaultlib modelsim_lib/msim/xil_defaultlib 
+# Modifying modelsim.ini
+# ** Warning: (vlog-159) Mode option -64 is not supported in this context and will be ignored.
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 13:28:29 on Jul 09,2025
+# vlog -64 -incr -work xil_defaultlib ../../../../camera_change_stream.srcs/sources_1/new/axi_dma_reader.v ../../../../camera_change_stream.srcs/sources_1/new/axi_stream_master.v ../../../../camera_change_stream.srcs/sources_1/new/bilinear_calculation.v ../../../../camera_change_stream.srcs/sources_1/new/dma_storage.v ../../../../camera_change_stream.srcs/sources_1/new/dvp_receiver.v ../../../../camera_change_stream.srcs/sources_1/new/dvp_sender.v ../../../../camera_change_stream.srcs/sources_1/new/fifo_change.v ../../../../camera_change_stream.srcs/sources_1/new/fifo_video.v ../../../../camera_change_stream.srcs/sources_1/new/line_buf.v ../../../../camera_change_stream.srcs/sources_1/new/ram_ctrl.v ../../../../camera_change_stream.srcs/sources_1/new/top_module.v ../../../../camera_change_stream.srcs/sources_1/new/video_scale_down_bilinear.v ../../../../camera_change_stream.srcs/sources_1/new/virtual_coordinate.v ../../../../camera_change_stream.srcs/sources_1/new/sim_tb.v 
+# -- Skipping module axi_dma_reader
+# -- Skipping module axi_stream_master
+# -- Skipping module bilinear_calculation
+# -- Skipping module dma_storage
+# -- Skipping module dvp_receiver
+# -- Skipping module dvp_sender
+# -- Skipping module fifo_change
+# -- Skipping module fifo_video
+# -- Skipping module line_buf
+# -- Skipping module ram_ctrl
+# -- Skipping module top_module
+# -- Skipping module video_scale_down_bilinear
+# -- Skipping module virtual_coordinate
+# -- Skipping module sim_tb
+# 
+# Top level modules:
+# 	sim_tb
+# End time: 13:28:29 on Jul 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# Model Technology ModelSim SE-64 vlog 2020.4 Compiler 2020.10 Oct 13 2020
+# Start time: 13:28:29 on Jul 09,2025
+# vlog -work xil_defaultlib glbl.v 
+# -- Compiling module glbl
+# 
+# Top level modules:
+# 	glbl
+# End time: 13:28:29 on Jul 09,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
